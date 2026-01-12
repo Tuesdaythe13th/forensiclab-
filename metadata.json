@@ -1,0 +1,8 @@
+{
+  "name": "H4RB1NG3R Forensic Laboratory",
+  "description": "A high-security AI forensic analysis and self-generating benchmark platform for auditing multi-modal model safety and resilience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
